@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfil de artista · VisualArt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Urbanist:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="oscuro">
+
+<header class="barra">
+  <a class="marca" href="index.html"><img src="sitio/LOGO BASICO1.png" alt="VisualArt"></a>
+  <label class="buscar">
+    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <span class="oculto">Buscar en la galería</span>
+    <input id="buscar" type="search" placeholder="Buscar">
+  </label>
+  <nav class="menu" id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="categorias.html">Categorías</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="soporte.html">Soporte</a>
+  </nav>
+  <button class="redondo abrir-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h16"/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="cielo">
+    <img class="foto" src="sitio/cielo.jpg" alt="">
+    <canvas id="estrellas" aria-hidden="true"></canvas>
+    <img class="cerros" src="sitio/cerros.webp" alt="">
+
+    <a class="redondo volver" id="volver" href="disciplina.html" aria-label="Volver a la categoría">
+      <svg class="icono" style="width:26px;height:26px" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+    </a>
+
+    <div class="ficha">
+      <div class="artista">
+        <img id="avatar" src="perfiles/artista.jpg" alt=""><span class="iniciales" id="iniciales" hidden></span>
+        <div>
+          <h1 id="nombre" tabindex="-1">Nombre del artista</h1>
+          <p id="oficio">Fotografía de naturaleza</p>
+        </div>
+      </div>
+      <p class="bio" id="bio">Dedicado a la astrofotografía, capturando cielos estrellados y paisajes nocturnos que transmiten la inmensidad y belleza del universo.</p>
+      <div class="acciones">
+        <button class="boton" id="contactar">Contactar</button>
+        <a href="#galeria">Portfolio</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="mailto:example@gmail.com">example@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="seccion" id="galeria">
+    <div class="cabecera">
+      <h2>Galería</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar galería"></div>
+    </div>
+    <div class="galeria mosaico" id="obras"></div>
+  </section>
+</main>
+
+<footer class="pie">
+  <a class="marca" href="index.html">VisualArt</a>
+  <a href="index.html">Inicio</a>
+  <a href="categorias.html">Categorías</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="preguntas.html">Preguntas frecuentes</a>
+  <a href="soporte.html">Soporte</a>
+  <span>Prototipo con contenido e imágenes de muestra</span>
+</footer>
+
+<dialog class="visor" id="visor" aria-label="Obra">
+  <button class="redondo" data-cerrar aria-label="Cerrar"><svg class="icono" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="lamina">
+    <img id="v-img" src="fotografia/g01.jpg" alt="">
+    <video id="v-clip" controls loop muted playsinline hidden></video>
+    <button class="redondo flecha" id="v-ant" aria-label="Anterior"><svg class="icono" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button class="redondo flecha" id="v-sig" aria-label="Siguiente"><svg class="icono" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+  <div class="pie-obra">
+    <button class="boton" id="v-contactar">Contactar al artista</button>
+    <button class="boton suave" id="v-perfil">Ver perfil del artista</button>
+  </div>
+</dialog>
+
+<dialog id="contacto" aria-labelledby="c-titulo">
+  <button class="redondo" data-cerrar aria-label="Cerrar"><svg class="icono" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <form id="formulario">
+    <h2 id="c-titulo">Contactar al artista</h2>
+    <label>Tu nombre <input id="c-nombre" required autocomplete="name"></label>
+    <label>Tu correo <input id="c-correo" type="email" required autocomplete="email"></label>
+    <label>Mensaje <textarea id="c-mensaje" rows="4" required></textarea></label>
+    <button class="boton">Enviar mensaje</button>
+    <p id="c-estado" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/comun.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/perfil.js"></script>
+</body>
+</html>

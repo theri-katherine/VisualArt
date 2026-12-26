@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Categorías de arte visual · VisualArt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Urbanist:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="claro">
+
+<header class="barra">
+  <a class="marca" href="index.html"><img src="sitio/LOGO BASICO1.png" alt="VisualArt"></a>
+  <label class="buscar">
+    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <span class="oculto">Buscar categorías o artistas</span>
+    <input id="buscar" type="search" placeholder="Buscar">
+  </label>
+  <nav class="menu" id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="categorias.html" aria-current="page">Categorías</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="soporte.html">Soporte</a>
+  </nav>
+  <button class="redondo abrir-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h16"/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="portada">
+    <a class="redondo" href="index.html" aria-label="Volver al inicio">
+      <svg class="icono" style="width:28px;height:28px" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+    </a>
+    <h1>Categorías de arte visual</h1>
+    <p>Abre una categoría para conocer sus temas y entrar a las obras.</p>
+  </section>
+
+<section class="subcategorias" id="categorias" aria-label="Categorías">
+    <div class="paneles" id="paneles"></div>
+    <p class="sin-resultado" id="sin-resultado" role="status" hidden>No encontramos esa categoría ni ese artista. Prueba con “óleo” o “retrato”.</p>
+  </section>
+
+  <section class="destacados" id="destacados">
+    <div class="cabecera">
+      <h2>Artistas destacados</h2>
+      <p>Elige una imagen para entrar al perfil de su artista. <a href="nosotros.html#constelacion">Ver a todos</a></p>
+    </div>
+    <div class="muro" id="muro"></div>
+  </section>
+</main>
+
+<footer class="pie">
+  <a class="marca" href="index.html">VisualArt</a>
+  <a href="index.html">Inicio</a>
+  <a href="categorias.html">Categorías</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="preguntas.html">Preguntas frecuentes</a>
+  <a href="soporte.html">Soporte</a>
+  <span>Prototipo con contenido e imágenes de muestra</span>
+</footer>
+
+<script src="js/comun.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/muro.js"></script>
+<script src="js/categorias.js"></script>
+</body>
+</html>

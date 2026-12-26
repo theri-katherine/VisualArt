@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotografía · VisualArt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Urbanist:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="oscuro">
+
+<header class="barra">
+  <a class="marca" href="index.html"><img src="sitio/LOGO BASICO1.png" alt="VisualArt"></a>
+  <label class="buscar">
+    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <span class="oculto">Buscar obras o artistas</span>
+    <input id="buscar" type="search" placeholder="Buscar">
+  </label>
+  <nav class="menu" id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="categorias.html" aria-current="page">Categorías</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="soporte.html">Soporte</a>
+  </nav>
+  <button class="redondo abrir-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h16"/></svg>
+  </button>
+</header>
+
+<main class="disciplina">
+  <section class="titular">
+    <a class="redondo" href="categorias.html" aria-label="Volver a categorías">
+      <svg class="icono" style="width:28px;height:28px" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+    </a>
+    <h1 id="nombre">Fotografía</h1>
+    <button class="mezclar" id="mezclar">
+      <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.500c5 0 6 10 11 10H21M3 17h3.500c1.800 0 3-1.300 4-3M21 7h-3.500c-1.800 0-3 1.300-4 3M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>
+      Mezclar
+    </button>
+    <div class="filtros" id="temas" role="group" aria-label="Filtrar por tema"></div>
+  </section>
+  <nav class="autores" id="autores" aria-label="Artistas de esta categoría"></nav>
+  <section class="mural" id="mural" aria-label="Obras de distintos artistas"></section>
+</main>
+
+<footer class="pie">
+  <a class="marca" href="index.html">VisualArt</a>
+  <a href="index.html">Inicio</a>
+  <a href="categorias.html">Categorías</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="preguntas.html">Preguntas frecuentes</a>
+  <a href="soporte.html">Soporte</a>
+  <span>Prototipo con contenido e imágenes de muestra</span>
+</footer>
+
+<script src="js/comun.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/disciplina.js"></script>
+</body>
+</html>

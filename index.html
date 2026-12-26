@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VisualArt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Urbanist:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="oscuro inicio">
+
+<header class="barra">
+  <a class="marca" href="index.html" aria-current="page">
+    <img src="sitio/LOGO BASICO1.png" alt="VisualArt">
+  </a>
+  <form class="buscar" action="categorias.html">
+    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <label class="oculto" for="buscar">Buscar categorías</label>
+    <input id="buscar" name="q" type="search" placeholder="Buscar">
+  </form>
+  <nav class="menu" id="menu">
+    <a href="index.html" aria-current="page">Inicio</a>
+    <a href="categorias.html">Categorías</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="soporte.html">Soporte</a>
+  </nav>
+  <button class="redondo abrir-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h16"/></svg>
+  </button>
+</header>
+
+<main class="hero">
+  <div class="collage" id="collage" aria-hidden="true"></div>
+  <div class="bienvenida">
+    <h1>Bienvenido a VisualArt</h1>
+    <h2>Fotografía, pintura, escultura, video y más:</h2>
+    <p>Entra por una disciplina y descubre a quienes la crean.</p>
+    <a class="boton" href="categorias.html">Explorar categorías</a>
+  </div>
+  <button class="redondo pausa" id="pausa" aria-label="Pausar el collage" aria-pressed="false">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg>
+  </button>
+</main>
+
+<script src="js/comun.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>

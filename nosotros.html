@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nosotros · VisualArt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Urbanist:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="oscuro">
+
+<header class="barra">
+  <a class="marca" href="index.html"><img src="sitio/LOGO BASICO1.png" alt="VisualArt"></a>
+  <form class="buscar" action="categorias.html">
+    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <label class="oculto" for="buscar">Buscar categorías</label>
+    <input id="buscar" name="q" type="search" placeholder="Buscar">
+  </form>
+  <nav class="menu" id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="categorias.html">Categorías</a>
+    <a href="nosotros.html" aria-current="page">Nosotros</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="soporte.html">Soporte</a>
+  </nav>
+  <button class="redondo abrir-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h16"/></svg>
+  </button>
+</header>
+
+<main class="nosotros">
+  <section class="intro">
+    <div>
+      <h1>Nosotros</h1>
+      <p class="grande-texto">VisualArt reúne a artistas de distintas ramas en un mismo lugar, para que una fotografía te lleve a un video y un video a quien lo filmó.</p>
+      <p id="resumen"></p>
+      <a class="boton" href="categorias.html">Ver categorías</a>
+    </div>
+    <div class="abanico" aria-hidden="true">
+      <img src="portadas-video/v4.jpg" alt=""><img src="escultura/e5.jpg" alt=""><img src="fotografia/m12.jpg" alt=""><img src="portadas-video/v2.jpg" alt=""><img src="fotografia/g01.jpg" alt="">
+    </div>
+  </section>
+
+  <section class="seccion mapa">
+    <div class="cabecera">
+      <h2>Artistas en órbita</h2>
+      <p>Cada órbita reúne a quienes comparten rama. Elige a alguien para ver su perfil.</p>
+    </div>
+    <div class="constelacion" id="constelacion">
+      <div class="orbita" id="orbita" aria-hidden="true"><div class="centro" id="centro"><b>VisualArt</b><span>Una órbita por rama</span></div></div>
+      <div class="lista-artistas" id="lista-artistas"></div>
+    </div>
+  </section>
+
+  <section class="seccion principios">
+    <h2>Cómo mostramos el arte</h2>
+    <div class="trio">
+      <article><img src="arte-digital/d2.jpg" alt=""><h3>Todas las ramas al mismo nivel</h3><p>El dibujo, el video y el modelado 3D ocupan el mismo espacio que la pintura o la fotografía.</p></article>
+      <article><img src="arte-digital/d6.jpg" alt=""><h3>El azar decide el orden</h3><p>Las obras se mezclan en cada visita, así nadie queda siempre primero ni siempre al final.</p></article>
+      <article><img src="dibujo-pintura/p2.jpg" alt=""><h3>La obra lleva a su autor</h3><p>Cada imagen muestra quién la hizo y abre su perfil, con más trabajos y una forma de contacto.</p></article>
+    </div>
+  </section>
+
+  <section class="seccion cierre">
+    <h2>¿Creas arte visual?</h2>
+    <p>Cuéntanos qué haces y te ayudamos a mostrarlo.</p>
+    <a class="boton" href="soporte.html?motivo=publicar">Quiero publicar mi obra</a>
+  </section>
+</main>
+
+<footer class="pie">
+  <a class="marca" href="index.html">VisualArt</a>
+  <a href="index.html">Inicio</a>
+  <a href="categorias.html">Categorías</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="preguntas.html">Preguntas frecuentes</a>
+  <a href="soporte.html">Soporte</a>
+  <span>Prototipo con contenido e imágenes de muestra</span>
+</footer>
+
+<script src="js/comun.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/nosotros.js"></script>
+</body>
+</html>
